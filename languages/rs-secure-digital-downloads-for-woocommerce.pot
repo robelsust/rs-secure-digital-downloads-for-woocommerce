@@ -1,0 +1,113 @@
+# Copyright (C) 2026 DevTeam
+# This file is distributed under the same license as the RS Secure Digital Downloads plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: RS Secure Digital Downloads for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-23 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: rs-secure-digital-downloads-for-woocommerce\n"
+
+msgid "RS Secure Digital Downloads requires WooCommerce to be active."
+msgstr ""
+
+msgid "RS Secure Digital Downloads Settings"
+msgstr ""
+
+msgid "RS Secure Digital Downloads"
+msgstr ""
+
+msgid "RS Secure Digital Downloads settings saved successfully!"
+msgstr ""
+
+msgid "All-In-One Digital Asset Engine: Modern Customer Vault, Anti-Piracy PDF Stamping, Cloudflare R2 / S3 & PWYW Pricing."
+msgstr ""
+
+msgid "General & Protection"
+msgstr ""
+
+msgid "Customer Vault"
+msgstr ""
+
+msgid "PDF Watermark"
+msgstr ""
+
+msgid "Cloud Storage (S3/R2)"
+msgstr ""
+
+msgid "Pay-What-You-Want"
+msgstr ""
+
+msgid "1-Click Lead Magnets"
+msgstr ""
+
+msgid "License Keys"
+msgstr ""
+
+msgid "Pro Features"
+msgstr ""
+
+msgid "My Digital Asset Vault"
+msgstr ""
+
+msgid "Access, stream, and download your purchased digital files securely."
+msgstr ""
+
+msgid "Files Available"
+msgstr ""
+
+msgid "Unlimited Access"
+msgstr ""
+
+msgid "Download File"
+msgstr ""
+
+msgid "No digital downloads found"
+msgstr ""
+
+msgid "You haven't purchased any digital files yet."
+msgstr ""
+
+msgid "Browse Shop"
+msgstr ""
+
+msgid "Your Digital Downloads Are Ready!"
+msgstr ""
+
+msgid "Download Now"
+msgstr ""
+
+msgid "Get Your Free Download"
+msgstr ""
+
+msgid "Enter your name and email to get instant access."
+msgstr ""
+
+msgid "Your Full Name"
+msgstr ""
+
+msgid "Email Address"
+msgstr ""
+
+msgid "Get Instant Download"
+msgstr ""
+
+msgid "Pay What You Want / Name Your Price:"
+msgstr ""
+
+msgid "Quick Tip:"
+msgstr ""
+
+msgid "Your Product License Keys"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Processing..."
+msgstr ""
+
+msgid "Copied! ✓"
+msgstr ""
